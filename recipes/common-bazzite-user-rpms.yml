@@ -3,6 +3,7 @@ repos:
   copr:
     - codifryed/CoolerControl
     - lizardbyte/stable
+    - jackgreiner/lug-helper
 install:
   packages:
     - Sunshine
@@ -12,3 +13,4 @@ install:
     - toolbox
     - gnome-browser-connector
     - htop
+    - lug-helper
