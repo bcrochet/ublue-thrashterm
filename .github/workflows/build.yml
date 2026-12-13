@@ -28,6 +28,7 @@ jobs:
         recipe:
           - bazzite-dev-nvidia-open-recipe.yml
           - dev-recipe.yml
+          - bazzite-dev-recipe.yml
     steps:
       # the build is fully handled by the reusable github action
       - name: Build Custom Image
